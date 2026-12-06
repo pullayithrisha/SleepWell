@@ -1,0 +1,9 @@
+# CI workflow: lint + pytest on every push and pull request
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
